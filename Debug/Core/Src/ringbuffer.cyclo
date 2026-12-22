@@ -1,5 +1,0 @@
-../Core/Src/ringbuffer.c:4:6:RingBuffer_Init	1
-../Core/Src/ringbuffer.c:12:9:RingBuffer_Write	2
-../Core/Src/ringbuffer.c:33:9:RingBuffer_Read	2
-../Core/Src/ringbuffer.c:52:9:RingBuffer_IsEmpty	1
-../Core/Src/ringbuffer.c:59:9:RingBuffer_IsFull	1
