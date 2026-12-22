@@ -1,3 +1,9 @@
-Debug/
-Release/
-*.launch
+/*
+!/inc/
+/inc/*
+!/inc/ringbuffer.h
+!/src/
+/src/*
+!/src/main.c
+!/inc/ringbuffer.c
+!/.gitignore
